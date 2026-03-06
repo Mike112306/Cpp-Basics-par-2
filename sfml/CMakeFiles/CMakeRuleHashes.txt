@@ -1,0 +1,11 @@
+# Hashes of file build rules.
+088fe22bcadc1c39a949b284c3762679 CMakeFiles/sfml
+72867d89cb73d6aa8346b56eccea684b CMakeFiles/sfml-complete
+31139b00d950ce398158a4df91f947fc sfml-prefix/src/sfml-stamp/sfml-build
+b1eb9bddf93be3d97a87e2547279d407 sfml-prefix/src/sfml-stamp/sfml-configure
+3ccb156850e53afc20b860f471a2a3a3 sfml-prefix/src/sfml-stamp/sfml-download
+6f10c00bf47a47cb2b2115d7e09b6188 sfml-prefix/src/sfml-stamp/sfml-install
+918c10ee5304e468eb1f23037774ea55 sfml-prefix/src/sfml-stamp/sfml-mkdir
+4ae590a7ad6bea5f8e4c131b34666faf sfml-prefix/src/sfml-stamp/sfml-patch
+57fb989fcb009d11e0e178d9544351e9 sfml-prefix/src/sfml-stamp/sfml-test
+9451d614baf015ea9b2a64df285caa07 sfml-prefix/src/sfml-stamp/sfml-update
